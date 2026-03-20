@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+.env
+
+# MacOS
+.DS_Store
